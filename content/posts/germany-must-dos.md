@@ -1,49 +1,54 @@
 +++
-date = '2026-12-29T23:35:30+01:00'
+date = '2026-12-30T00:27:00+01:00'
 draft = false
 title = "Germany: Must-Do's, Must-Not-Do's, and Tips for a Great Stay"
+description = "Berlin, Munich, Cologne and more — sights, food, photo spots and practical tips for Germany."
+tags = ['germany', 'europe', 'city-guide']
 +++
 
-Belgium, known for its rich history, stunning medieval towns, world-class chocolate, and beer culture, offers a variety of experiences. Here's a practical guide to make the most of your time in this charming country.
+Germany mixes big-city energy, fairytale old towns, castles, and
+serious beer and sausage culture. Here is a practical guide.
 
 ## Things to See
 
-- **Brussels** — Grand Place, Atomium, Royal Palace, Mont des Arts.
-- **Bruges** — UNESCO medieval city: Markt Square, Belfry, canal boat ride.
-- **Ghent** — Gravensteen Castle, St. Bavo's Cathedral, Korenmarkt.
-- **Antwerp** — fashion and diamond district, Cathedral of Our Lady, MAS museum.
-- **Dinant** — cathedral and citadel on the Meuse River.
-- **Waterloo** — the battlefield where Napoleon faced his final defeat.
+- **Berlin** — Brandenburg Gate, Berlin Wall Memorial, Museum Island, Reichstag dome (book ahead).
+- **Munich** — Marienplatz, English Garden, Nymphenburg Palace; base for Neuschwanstein Castle day trip.
+- **Cologne** — the cathedral right outside the main station, Rhine promenade, old town.
+- **Hamburg** — harbour, Elbphilharmonie, Speicherstadt warehouses.
+- **Heidelberg** — castle ruins and old bridge over the Neckar.
+- **Rhine Valley** — castles, vineyards and river cruises between Boppard and Rüdesheim.
 
 ## Where to Eat
 
-- **Belgian waffles** — crispy or soft, with cream, chocolate, or fruit.
-- **Moules-frites** — mussels with fries; try Chez Léon in Brussels.
-- **Chocolate** — Pierre Marcolini, Godiva, Neuhaus.
-- **Beer** — Trappist, Lambic, Dubbel; Delirium Café has a huge selection.
-- **Stoofvlees** — beef stew made with Belgian beer, served with fries.
-- **Belgian fries** — with your choice of sauces; try Fritland in Brussels.
+- **Currywurst** — Berlin's famous sausage with curry ketchup.
+- **Schnitzel** — breaded and fried, with fries or potato salad.
+- **Pretzels and bread** — German bakeries are excellent and cheap.
+- **Beer** — try local styles: Kölsch in Cologne, Helles in Munich, Pilsner in the north.
+- **Döner kebab** — invented in Berlin, a must-try street food.
+- **Black Forest cake** — if you are anywhere near the southwest.
 
 ## Best Spots for Photos
 
-Grand Place at night, Bruges canals early morning, the Atomium,
-Gravensteen Castle, Antwerp Cathedral, and Dinant's citadel over the Meuse.
+Brandenburg Gate at sunrise, Neuschwanstein from Marienbrücke bridge,
+Cologne Cathedral from the Hohenzollern Bridge, Heidelberg Castle
+from the Philosopher's Walk, and Hamburg harbour at blue hour.
 
 ## Getting Around
 
-- **Trains (SNCB)** — fast and affordable between cities.
-- **Buses** — De Lijn in Flanders, TEC in Wallonia.
-- **Bikes** — very bike-friendly, especially Ghent and Bruges.
-- **Uber** — available in Brussels and Antwerp.
+- **Trains (Deutsche Bahn)** — ICE fast trains between big cities; book early for cheaper fares.
+- **Deutschlandticket** — monthly pass for regional trains, trams and buses.
+- **U-Bahn / S-Bahn** — easy metro systems in Berlin, Munich, Hamburg.
+- **Bikes** — Berlin and Munich are very bike-friendly.
 
 ## What to Avoid
 
-- Overcrowded tourist areas at peak hours — go early or late.
-- Overpriced restaurants near main squares — eat where locals eat.
-- Spending all your time in one city — Belgium is small, explore it.
+- Assuming cards work everywhere — Germany still loves cash, especially small shops.
+- Shops on Sunday — most are closed; plan shopping for Saturday.
+- Jaywalking in front of locals — wait for the green man.
+- Booking trains last minute — ICE prices rise a lot.
 
 ## Additional Recommendations
 
-Day trip to Ghent, Waterloo Battlefield, the Ardennes for nature,
-a beer tour in Brussels or Bruges, and Leuven — my home city —
-for its university, Old Market Square, and Town Hall.
+Day trip from Munich to Neuschwanstein, Christmas markets in
+December (Nuremberg and Dresden are famous), the Romantic Road
+towns like Rothenburg, and a Rhine river cruise in summer.
