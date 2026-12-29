@@ -10,6 +10,36 @@
 		
 		
 		
+			<lastBuildDate>Wed, 30 Dec 2026 00:27:00 +0100</lastBuildDate>
+		
 			<atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>City-Guide</title>
+				<link>http://localhost:1313/tags/city-guide/</link>
+				<pubDate>Wed, 30 Dec 2026 00:27:00 +0100</pubDate>
+				<guid>http://localhost:1313/tags/city-guide/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Europe</title>
+				<link>http://localhost:1313/tags/europe/</link>
+				<pubDate>Wed, 30 Dec 2026 00:27:00 +0100</pubDate>
+				<guid>http://localhost:1313/tags/europe/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Germany</title>
+				<link>http://localhost:1313/tags/germany/</link>
+				<pubDate>Wed, 30 Dec 2026 00:27:00 +0100</pubDate>
+				<guid>http://localhost:1313/tags/germany/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Belgium</title>
+				<link>http://localhost:1313/tags/belgium/</link>
+				<pubDate>Tue, 29 Dec 2026 23:35:30 +0100</pubDate>
+				<guid>http://localhost:1313/tags/belgium/</guid>
+				<description></description>
+			</item>
 	</channel>
 </rss>

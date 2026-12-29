@@ -2,6 +2,8 @@
 date = '2026-12-29T23:35:30+01:00'
 draft = false
 title = "Belgium: Must-Do's, Must-Not-Do's, and Tips for a Great Stay"
+description = "Brussels, Bruges, Ghent, Antwerp — sights, food, photo spots and practical tips for Belgium."
+tags = ['belgium', 'europe', 'city-guide']
 +++
 
 Belgium, known for its rich history, stunning medieval towns, world-class chocolate, and beer culture, offers a variety of experiences. Here's a practical guide to make the most of your time in this charming country.
