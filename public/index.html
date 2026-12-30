@@ -121,7 +121,15 @@
 	<meta name="twitter:title" content="Beyond Borders">
 	<meta name="twitter:description" content="Explore the world, one journey at a time. Discover beautiful destinations, hidden gems, local food, cultural experiences, breathtaking photography spots, and practical travel tips. Get inspired to explore new places, embrace different cultures, and create unforgettable memories beyond borders.">
 
-	
+	<style>
+  @media (max-width: 60em) {
+    .cover .pv6-l { padding-top: 2rem; padding-bottom: 2rem; }
+    .cover h1 { font-size: 2rem; }
+  }
+  .post-card { transition: transform .15s ease, box-shadow .15s ease; }
+  .post-card:hover { transform: translateY(-3px); }
+</style>
+
   </head><body class="ma0 flex flex-column min-vh-100 avenir bg-near-white development is-home">
 
 
@@ -163,27 +171,25 @@
 
 <main class="pb7 flex-grow-1" role="main">
 <article class="pa3 pa4-ns">
-  <section class="flex-ns flex-wrap justify-center mt4">
+  <section class="flex flex-wrap justify-center mt3 mt4-ns">
     
-    <div class="w-100 w-40-l ma3 bg-white shadow-4 br2">
+    <a href="/posts/germany-must-dos/" target="_blank" rel="noopener"
+       class="post-card w-100 w-45-m w-30-l ma2 ma3-ns bg-white shadow-4 br2 overflow-hidden link color-inherit db">
       <div class="pa4">
-        <h2 class="f3 fw1 athelas mt0 lh-title">
-          <a href="/posts/germany-must-dos/" target="_blank" rel="noopener" class="color-inherit dim link">Germany: Must-Do&#39;s, Must-Not-Do&#39;s, and Tips for a Great Stay</a>
-        </h2>
+        <h2 class="f3 fw1 athelas mt0 lh-title">Germany: Must-Do&#39;s, Must-Not-Do&#39;s, and Tips for a Great Stay</h2>
         <p class="f6 lh-copy mid-gray">Berlin, Munich, Cologne and more — sights, food, photo spots and practical tips for Germany.</p>
-        <a href="/posts/germany-must-dos/" target="_blank" rel="noopener" class="ba b--moon-gray bg-light-gray br2 color-inherit dib f7 hover-bg-moon-gray link mt2 ph3 pv2">Read post →</a>
+        <span class="ba b--moon-gray bg-light-gray br2 dib f7 mt2 ph3 pv2">Read post →</span>
       </div>
-    </div>
+    </a>
     
-    <div class="w-100 w-40-l ma3 bg-white shadow-4 br2">
+    <a href="/posts/belgium-must-dos/" target="_blank" rel="noopener"
+       class="post-card w-100 w-45-m w-30-l ma2 ma3-ns bg-white shadow-4 br2 overflow-hidden link color-inherit db">
       <div class="pa4">
-        <h2 class="f3 fw1 athelas mt0 lh-title">
-          <a href="/posts/belgium-must-dos/" target="_blank" rel="noopener" class="color-inherit dim link">Belgium: Must-Do&#39;s, Must-Not-Do&#39;s, and Tips for a Great Stay</a>
-        </h2>
+        <h2 class="f3 fw1 athelas mt0 lh-title">Belgium: Must-Do&#39;s, Must-Not-Do&#39;s, and Tips for a Great Stay</h2>
         <p class="f6 lh-copy mid-gray">Brussels, Bruges, Ghent, Antwerp — sights, food, photo spots and practical tips for Belgium.</p>
-        <a href="/posts/belgium-must-dos/" target="_blank" rel="noopener" class="ba b--moon-gray bg-light-gray br2 color-inherit dib f7 hover-bg-moon-gray link mt2 ph3 pv2">Read post →</a>
+        <span class="ba b--moon-gray bg-light-gray br2 dib f7 mt2 ph3 pv2">Read post →</span>
       </div>
-    </div>
+    </a>
     
   </section>
 </article>

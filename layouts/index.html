@@ -1,16 +1,15 @@
 {{ define "main" }}
 <article class="pa3 pa4-ns">
-  <section class="flex-ns flex-wrap justify-center mt4">
+  <section class="flex flex-wrap justify-center mt3 mt4-ns">
     {{ range where .Site.RegularPages "Section" "posts" }}
-    <div class="w-100 w-40-l ma3 bg-white shadow-4 br2">
+    <a href="{{ .RelPermalink }}" target="_blank" rel="noopener"
+       class="post-card w-100 w-45-m w-30-l ma2 ma3-ns bg-white shadow-4 br2 overflow-hidden link color-inherit db">
       <div class="pa4">
-        <h2 class="f3 fw1 athelas mt0 lh-title">
-          <a href="{{ .RelPermalink }}" target="_blank" rel="noopener" class="color-inherit dim link">{{ .Title }}</a>
-        </h2>
+        <h2 class="f3 fw1 athelas mt0 lh-title">{{ .Title }}</h2>
         <p class="f6 lh-copy mid-gray">{{ .Description }}</p>
-        <a href="{{ .RelPermalink }}" target="_blank" rel="noopener" class="ba b--moon-gray bg-light-gray br2 color-inherit dib f7 hover-bg-moon-gray link mt2 ph3 pv2">Read post →</a>
+        <span class="ba b--moon-gray bg-light-gray br2 dib f7 mt2 ph3 pv2">Read post →</span>
       </div>
-    </div>
+    </a>
     {{ end }}
   </section>
 </article>
